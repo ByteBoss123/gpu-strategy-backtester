@@ -1,0 +1,45 @@
+{
+  "hardware": "Kaggle, NVIDIA Tesla T4, 4-vCPU Intel Xeon @ 2.0 GHz",
+  "combos": 12000,
+  "days": 2513,
+  "assets": 30,
+  "timing": {
+    "cpu_openmp_4_threads_s": 2.0017,
+    "gpu_t4_median_ms": 90.7928,
+    "speedup": 22.05
+  },
+  "cpu_gpu_max_abs_diff": {
+    "is_sharpe": 1e-06,
+    "oos_sharpe": 1e-06,
+    "oos_maxdd": 1e-06
+  },
+  "is_best": {
+    "params": {
+      "L": 110,
+      "skip": 5,
+      "H": 10,
+      "k": 1,
+      "dir": "momentum"
+    },
+    "is_sharpe": 1.287,
+    "oos_sharpe": 0.137,
+    "oos_ann_ret": 0.036,
+    "oos_maxdd": 0.462
+  },
+  "is_best_oos_percentile": 75.5,
+  "spearman_is_vs_oos_sharpe": 0.0197,
+  "share_combos_positive_oos": 0.3865,
+  "median_oos_sharpe": -0.098,
+  "median_oos_sharpe_top_decile_is": 0.046,
+  "median_oos_sharpe_rest": -0.117,
+  "by_family": {
+    "momentum": {
+      "median_is": 0.472,
+      "median_oos": -0.141
+    },
+    "reversal": {
+      "median_is": -0.62,
+      "median_oos": -0.057
+    }
+  }
+}
